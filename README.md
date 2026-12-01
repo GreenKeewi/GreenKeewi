@@ -1,39 +1,44 @@
 <div align="center">
 
-# Harshith Seeta
+# hey, i'm harsh 👋
 
-**Forward Deployed Engineer in the making · GTM Engineer · Founder**
+**i build apps, websites, and startup stuff.**
 
-I build software, improve product experiences, and move ideas from rough sketch to working product.
+15 · Mississauga, Canada · coding since 9  
+currently a Go-To-Market Engineer at Dreamwork HQ
 
-[Portfolio](https://harshs.dev) · [GitHub](https://github.com/GreenKeewi) · [Email](mailto:harshithseeta+lk@gmail.com)
+[🌐 portfolio](https://harshs.dev) · [💻 github](https://github.com/GreenKeewi) · [✉️ email](mailto:harshithseeta+lk@gmail.com)
 
 </div>
 
 ---
 
-### What I’m focused on
+### currently
 
-- **Dreamwork HQ** — Go-To-Market Engineer and product-minded builder. I work on ICP clarity, funnels, and onboarding to make the path from first touch to product value smoother.
-- **GoGo** — Founder building a study app that helps students stay on top of their work. Currently on hold.
-- **Building toward FDE** — I like working close to users, understanding messy problems, and shipping practical software quickly.
+🛠️ At **Dreamwork HQ**, I work on ICP, funnels, and onboarding — basically making it easier for the right people to get what the product does and actually use it.
 
-### Selected projects
+🌱 Building **GoGo**, a study app for staying on top of school. It’s on hold for now.
 
-- **[Finance It Calculator](https://financeitcalculator.ca/)** — A financing calculator I built for an early client project.
-- **[I Need Investors](https://ineedinvestors.vercel.app/)** — A project exploring startup fundraising and investor discovery.
-- **[Lumee](https://lumee.harshs.dev/)** — A conversational learning project.
+🚀 Interested in startups, product, design, and building useful things fast. I’m especially interested in **forward deployed engineering**.
 
-### Tools I reach for
+### things i've built
 
-`Python` · `TypeScript` · `JavaScript` · `React` · `Next.js` · `SQL` · `MongoDB` · `AWS` · `APIs` · `LLMs` · `Machine Learning`
+| Project | What it is |
+|:--|:--|
+| [**Finance It Calculator**](https://financeitcalculator.ca/) | A simple financing calculator I built for an early client project. |
+| [**I Need Investors**](https://ineedinvestors.vercel.app/) | A project around finding investors for startups. |
+| [**Lumee**](https://lumee.harshs.dev/) | A conversational learning project. |
 
-### A little more
+### my toolbox 🧰
 
-I’m 15, based in Mississauga, and have been coding since I was 9. I’m drawn to startups, creative problem-solving, product design, and the fast feedback loop of building something real and getting it into people’s hands.
+`Python` · `TypeScript` · `JavaScript / JSX / TSX` · `React` · `Next.js`  
+`SQL` · `MongoDB` · `AWS` · `APIs` · `LLMs` · `AI / ML`
 
-Currently in Grade 10 at St. Francis Xavier Secondary School. Previously attended Craig Kielburger Secondary School for Grade 9.
+### outside the editor
+
+🎨 I like design and creative work just as much as the engineering side.  
+⚡ I like getting an idea working, putting it in front of people, and making it better.
 
 ---
 
-<sub>Always learning. Always building.</sub>
+<sub>currently in Grade 10 at St. Francis Xavier Secondary School · previously Grade 9 at Craig Kielburger Secondary School</sub>
